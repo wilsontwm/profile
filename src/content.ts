@@ -35,12 +35,11 @@ export const aboutStats = [
   { value: '8–10', label: 'engineers led' },
 ];
 
-// Drop your PDF into /public and put its file name in `url` (e.g. 'Wilson_Tan_Resume.pdf').
-// While `url` is empty the download buttons are hidden.
+// PDF lives in /public/files. While `url` is empty the download buttons are hidden.
 export const resume = {
-  url: '',
+  url: 'files/Wilson_Tan_Resume.pdf',
   fileName: 'Wilson_Tan_Resume.pdf',
-  meta: '2 pages · updated [MONTH YEAR]',
+  meta: '2 pages · updated Dec 2026',
 };
 
 export interface Role {
